@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "selenium",
+        "License": "Apache-2.0",
+        "License File": "../LICENSE",
+        "Version Number": "1e954903022e9386b9acf452c24f4458dd4c4fc1",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://chromium.googlesource.com/external/github.com/SeleniumHQ/selenium/py.git@1e954903022e9386b9acf452c24f4458dd4c4fc1",
+        "Description": "第三方软件selenium，Web浏览器自动化测试工具"
+    }
+]
